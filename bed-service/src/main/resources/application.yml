@@ -1,12 +1,17 @@
 server:
   port: 8081
+
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5433/hospitalflow
     username: hospital
     password: hospital
+    hikari:
+      connection-init-sql: SET TIME ZONE 'Asia/Kolkata'
+
   jackson:
     time-zone: Asia/Kolkata
+
   jpa:
     hibernate:
       ddl-auto: update
