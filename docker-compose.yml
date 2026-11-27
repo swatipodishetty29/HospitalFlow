@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: hospitalflow-db
+    environment:
+      POSTGRES_DB: hospitalflow
+      POSTGRES_USER: hospital
+      POSTGRES_PASSWORD: hospital
+    ports:
+      - "5433:5432"
+    volumes:
+      - hospitalflow_data:/var/lib/postgresql/data
+volumes:
+  hospitalflow_data:
